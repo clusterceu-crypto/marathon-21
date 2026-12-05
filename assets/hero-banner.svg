@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1800 600" role="img" aria-labelledby="title desc">
+<title id="title">21 день без цукру — Різдвяне оновлення</title><desc id="desc">Зимовий різдвяний банер із круглим логотипом марафону, ялинковими гілками, снігом і золотими акцентами.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#062c20"/><stop offset=".55" stop-color="#0d5038"/><stop offset="1" stop-color="#073323"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff0ad"/><stop offset=".45" stop-color="#dcae45"/><stop offset="1" stop-color="#9f6a19"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#e8bd62" stop-opacity=".26"/><stop offset="1" stop-color="#e8bd62" stop-opacity="0"/></radialGradient>
+ <clipPath id="logoClip"><circle cx="300" cy="300" r="218"/></clipPath>
+ <filter id="shadow"><feGaussianBlur stdDeviation="9"/></filter>
+</defs>
+<rect width="1800" height="600" rx="34" fill="url(#bg)"/>
+<circle cx="1470" cy="70" r="390" fill="url(#glow)"/>
+<rect x="16" y="16" width="1768" height="568" rx="28" fill="none" stroke="url(#gold)" stroke-width="5"/>
+<rect x="25" y="25" width="1750" height="550" rx="23" fill="none" stroke="#f9e8ae" stroke-opacity=".35" stroke-width="1.5"/>
+<!-- snow flecks -->
+<g fill="#fff" opacity=".82"><circle cx="760" cy="75" r="3"/><circle cx="915" cy="42" r="2"/><circle cx="1100" cy="105" r="3"/><circle cx="1320" cy="54" r="2"/><circle cx="1540" cy="150" r="3"/><circle cx="1690" cy="85" r="2"/><circle cx="980" cy="520" r="2"/><circle cx="1220" cy="470" r="3"/><circle cx="1450" cy="520" r="2"/><circle cx="1640" cy="440" r="3"/></g>
+<!-- pine sprigs -->
+<g stroke="#174e35" stroke-width="12" stroke-linecap="round" fill="none"><path d="M0 0Q115 80 210 235"/><path d="M1800 0Q1690 90 1580 245"/><path d="M0 500Q100 440 190 340"/><path d="M1800 510Q1690 430 1605 345"/></g>
+<g stroke="#5e9860" stroke-width="7" stroke-linecap="round"><path d="M20 20l80 10m-55 30 90 0m-52 42 95 5m-65 40 85 10m-38 46 65 12M1780 20l-80 10m55 30-90 0m52 42-95 5m65 40-85 10m38 46-65 12M25 490l80-12m-48-28 86-12m-43-30 87-12M1775 500l-80-12m48-28-86-12m43-30-87-12"/></g>
+<!-- snow caps -->
+<path d="M0 535Q180 485 330 560Q510 520 690 590H0Z" fill="#f5f4e9" opacity=".96"/>
+<path d="M1800 525Q1640 470 1510 555Q1350 515 1210 590H1800Z" fill="#f5f4e9" opacity=".96"/>
+<!-- logo plate -->
+<circle cx="300" cy="300" r="239" fill="#061e16" opacity=".55" filter="url(#shadow)"/>
+<circle cx="300" cy="300" r="231" fill="url(#gold)"/>
+<circle cx="300" cy="300" r="222" fill="#fffaf0"/>
+<image xlink:href="/marathon-21/assets/logo.jpg" href="/marathon-21/assets/logo.jpg" x="82" y="82" width="436" height="436" preserveAspectRatio="xMidYMid slice" clip-path="url(#logoClip)"/>
+<circle cx="300" cy="300" r="225" fill="none" stroke="#fff0b5" stroke-width="5"/>
+<!-- text -->
+<g font-family="Georgia, 'Times New Roman', serif" text-anchor="middle">
+ <text x="1080" y="142" fill="#ffe3a0" font-size="45" font-weight="bold" letter-spacing="9">❄  ЗИМОВИЙ РІЗДВЯНИЙ МАРАФОН</text>
+ <path d="M690 185H1470" stroke="url(#gold)" stroke-width="3"/><path d="M1065 170l13 15-13 15-13-15z" fill="#f5d47e"/>
+ <text x="1080" y="330" fill="#e7b84e" opacity=".45" font-size="128" font-weight="bold">21 день без цукру</text>
+ <text x="1070" y="318" fill="#ffe5a0" font-size="126" font-weight="bold">21 день без цукру</text>
+ <path d="M730 375Q1080 420 1435 375" stroke="url(#gold)" stroke-width="5" fill="none"/>
+ <text x="1080" y="470" fill="#fff" font-size="56">Різдвяне оновлення</text>
+ <text x="1080" y="530" fill="#f6d98f" font-size="39">7–27 грудня 2026 року</text>
+</g>
+<g fill="#e9c46d"><path d="M670 260l8 18 18 8-18 8-8 18-8-18-18-8 18-8z"/><path d="M1510 285l7 15 15 7-15 7-7 15-7-15-15-7 15-7z"/></g>
+</svg>
